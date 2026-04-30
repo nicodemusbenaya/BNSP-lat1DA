@@ -1,0 +1,20 @@
+ID_Produk,Nama_Produk,ID_Kategori,Harga_Satuan
+PRD-101,Laptop Asus VivoBook,KAT-01,7500000
+PRD-102,Mouse Wireless Logitech,KAT-02,350000
+PRD-103,Monitor LG 24 inch,KAT-01,2800000
+PRD-104,Keyboard Mechanical,KAT-02,850000
+PRD-106,Headset Gaming,KAT-02,450000
+PRD-107,RAM DDR4 16GB,KAT-03,750000
+PRD-108,Webcam Logitech HD,KAT-02,650000
+PRD-109,Printer Canon PIXMA,KAT-01,1850000
+PRD-110,Tinta Printer Canon,KAT-04,120000
+PRD-111,Flash Drive 64GB,KAT-05,95000
+PRD-112,Laptop Stand Aluminium,KAT-02,320000
+PRD-113,Monitor Samsung 27 inch,KAT-01,4200000
+PRD-114,Laptop Lenovo IdeaPad,KAT-01,8200000
+PRD-115,UPS 650VA,KAT-01,750000
+PRD-116,Cooling Pad Laptop,KAT-02,185000
+PRD-117,Printer HP LaserJet,KAT-01,3500000
+PRD-118,Speaker Bluetooth JBL,KAT-02,650000
+PRD-119,Hard Disk External 1TB,KAT-05,850000
+PRD-120,Kabel HDMI 2m,KAT-02,75000
